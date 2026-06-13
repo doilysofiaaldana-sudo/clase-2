@@ -1,0 +1,89 @@
+/*referencia con palabra clave */
+
+        p {font-size: 20px; }
+        h1 {font-size: 40px;
+             color: #F527AD;    
+          font-family: "Oswald", sans-serif; 
+         text-align: center;   
+         border-bottom: 4px solid #9446C2;}
+
+         img{
+            height: 70px;
+            width: 70px;
+         }
+
+         /*referencias con el atributo id*/
+
+         #texto1 {font-size: 30px;}
+
+           /*referencias con el atributo class*/
+
+           .texto1 {color: rgb(137, 128, 214);}
+
+
+           *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+           }
+
+           nav{
+            background-color: #EBC0C0 ;
+           }
+
+           nav ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+           }
+
+           nav ul li {
+            margin: o;
+           }
+
+           nav ul li a {
+            display: block;
+            color: #9446C2;
+            padding: 15px 25px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            transition: background-color 0.3s;
+           }
+
+           
+            nav ul li a:hover{
+            background-color:#C0EDEC;
+           } 
+
+           section{
+            width: 80%;
+            max-width: 100 px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: antiquewhite;
+
+
+           }
+           section article{
+            background-color: bisque;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 10px #E84F86;
+           }
+
+           section article header{
+            margin-bottom: 20px;
+            border-bottom: 2px solid #A8637B;
+            padding-bottom: 10px;  
+          }
+
+          section article head{
+            color: #C70649;
+            text-align: center;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; ;
+          }
+           
+          section article figure{
+            display: flex;
+            justify-content: center;
+          }
+    
